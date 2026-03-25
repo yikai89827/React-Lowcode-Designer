@@ -1,0 +1,30 @@
+{
+  "name": "@lowcode-designer/utils",
+  "version": "0.1.0",
+  "description": "低代码设计器工具函数",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite build --watch",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "vite": "^5.0.12",
+    "vite-plugin-dts": "^3.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

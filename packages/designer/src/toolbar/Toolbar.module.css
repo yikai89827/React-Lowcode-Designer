@@ -1,0 +1,75 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0 16px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--designer-text);
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modeButton {
+  padding: 6px 16px;
+  border: 1px solid var(--designer-border);
+  background-color: var(--designer-panel-bg);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.modeButton:hover {
+  border-color: var(--designer-primary);
+}
+
+.modeButton.active {
+  background-color: var(--designer-primary);
+  color: white;
+  border-color: var(--designer-primary);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.button {
+  padding: 6px 16px;
+  border: 1px solid var(--designer-border);
+  background-color: var(--designer-panel-bg);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.button:hover {
+  border-color: var(--designer-primary);
+  color: var(--designer-primary);
+}
+
+.button:last-child {
+  background-color: var(--designer-primary);
+  color: white;
+  border-color: var(--designer-primary);
+}
+
+.button:last-child:hover {
+  background-color: var(--designer-primary-hover);
+}

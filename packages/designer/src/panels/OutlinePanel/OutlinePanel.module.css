@@ -1,0 +1,61 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.header {
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--designer-border);
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.content {
+  flex: 1;
+  overflow: auto;
+  padding: 8px 0;
+}
+
+.tree {
+  font-size: 13px;
+}
+
+.treeNode {
+  user-select: none;
+}
+
+.treeItem {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.treeItem:hover {
+  background-color: var(--designer-hover);
+}
+
+.treeItem.selected {
+  background-color: var(--designer-selected);
+}
+
+.treeIcon {
+  margin-right: 6px;
+  font-size: 14px;
+}
+
+.treeLabel {
+  color: var(--designer-text);
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--designer-text-secondary);
+}

@@ -1,0 +1,98 @@
+.node {
+  position: absolute;
+  border: 1px solid transparent;
+  cursor: move;
+  user-select: none;
+}
+
+.node:hover {
+  border-color: var(--designer-primary);
+}
+
+.selected {
+  border-color: var(--designer-selected-border);
+  background-color: var(--designer-selected);
+}
+
+.dragOver {
+  border-color: #52c41a;
+  background-color: #f6ffed;
+}
+
+.nodeHeader {
+  position: absolute;
+  top: -24px;
+  left: 0;
+  padding: 2px 8px;
+  background-color: var(--designer-primary);
+  color: white;
+  font-size: 12px;
+  border-radius: 2px 2px 0 0;
+  white-space: nowrap;
+}
+
+.nodeContent {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.resizeHandle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: var(--designer-primary);
+  border-radius: 50%;
+}
+
+.resizeHandleN {
+  top: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: n-resize;
+}
+
+.resizeHandleE {
+  top: 50%;
+  right: -4px;
+  transform: translateY(-50%);
+  cursor: e-resize;
+}
+
+.resizeHandleS {
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: s-resize;
+}
+
+.resizeHandleW {
+  top: 50%;
+  left: -4px;
+  transform: translateY(-50%);
+  cursor: w-resize;
+}
+
+.resizeHandleNE {
+  top: -4px;
+  right: -4px;
+  cursor: ne-resize;
+}
+
+.resizeHandleNW {
+  top: -4px;
+  left: -4px;
+  cursor: nw-resize;
+}
+
+.resizeHandleSE {
+  bottom: -4px;
+  right: -4px;
+  cursor: se-resize;
+}
+
+.resizeHandleSW {
+  bottom: -4px;
+  left: -4px;
+  cursor: sw-resize;
+}

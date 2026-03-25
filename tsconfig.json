@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@lowcode-designer/core": ["./packages/core/src"],
+      "@lowcode-designer/designer": ["./packages/designer/src"],
+      "@lowcode-designer/renderer": ["./packages/renderer/src"],
+      "@lowcode-designer/components": ["./packages/components/src"],
+      "@lowcode-designer/utils": ["./packages/utils/src"]
+    }
+  },
+  "include": ["packages/*/src/**/*", "playground/src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

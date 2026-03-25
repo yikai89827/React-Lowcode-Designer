@@ -1,0 +1,49 @@
+.designer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: var(--designer-bg);
+}
+
+.toolbar {
+  flex-shrink: 0;
+  height: 48px;
+  background-color: var(--designer-panel-bg);
+  border-bottom: 1px solid var(--designer-border);
+}
+
+.workspace {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.leftPanel {
+  width: 280px;
+  flex-shrink: 0;
+  background-color: var(--designer-panel-bg);
+  border-right: 1px solid var(--designer-border);
+  overflow: auto;
+}
+
+.centerPanel {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+}
+
+.rightPanel {
+  width: 300px;
+  flex-shrink: 0;
+  background-color: var(--designer-panel-bg);
+  border-left: 1px solid var(--designer-border);
+  overflow: auto;
+}
+
+.bottomPanel {
+  height: 200px;
+  flex-shrink: 0;
+  background-color: var(--designer-panel-bg);
+  border-top: 1px solid var(--designer-border);
+  overflow: auto;
+}

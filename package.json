@@ -1,0 +1,60 @@
+{
+  "name": "react-lowcode-designer",
+  "version": "0.1.0",
+  "description": "企业级 React 低代码可视化设计器",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter playground dev",
+    "build": "pnpm -r build",
+    "build:core": "pnpm --filter @lowcode-designer/core build",
+    "build:designer": "pnpm --filter @lowcode-designer/designer build",
+    "build:renderer": "pnpm --filter @lowcode-designer/renderer build",
+    "build:components": "pnpm --filter @lowcode-designer/components build",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "typecheck": "tsc --noEmit",
+    "clean": "pnpm -r exec rm -rf dist node_modules/.cache",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "pnpm build && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^3.2.4",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.1"
+  },
+  "packageManager": "pnpm@8.14.1",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lowcode-designer/react-lowcode-designer.git"
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "lowcode",
+    "nocode",
+    "visual-editor",
+    "react",
+    "designer",
+    "drag-drop",
+    "schema-driven"
+  ]
+}
